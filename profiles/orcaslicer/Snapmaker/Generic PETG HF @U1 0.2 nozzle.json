@@ -67,7 +67,7 @@
         "1.75"
     ],
     "filament_max_volumetric_speed": [
-        "20",
+        "1",
         "1"
     ],
     "filament_minimal_purge_on_wipe_tower": [
@@ -131,7 +131,8 @@
         "0"
     ],
     "filament_multitool_ramming_volume": [
-        "0"
+        "1",
+        "1"
     ],
     "nozzle_temperature_initial_layer": [
         "275"
@@ -205,12 +206,8 @@
     ],
     "setting_id": "7yjLWAdcQe4ndo1z",
     "filament_multitool_ramming_flow": [
-        "20",
-        "20",
-        "20",
-        "20",
-        "20",
-        "20"
+        "2",
+        "2"
     ],
     "compatible_printers": [
         "Snapmaker U1 (0.2 nozzle)"
