@@ -1,0 +1,190 @@
+{
+    "type": "filament",
+    "name": "PrintaLot Sensaflex @Qidi Q2",
+    "from": "system",
+    "instantiation": "true",
+    "cool_plate_temp": [
+        "0"
+    ],
+    "eng_plate_temp": [
+        "95"
+    ],
+    "hot_plate_temp": [
+        "85"
+    ],
+    "supertack_plate_temp": [
+        "30"
+    ],
+    "textured_plate_temp": [
+        "95"
+    ],
+    "textured_cool_plate_temp": [
+        "30"
+    ],
+    "cool_plate_temp_initial_layer": [
+        "0"
+    ],
+    "eng_plate_temp_initial_layer": [
+        "95"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "85"
+    ],
+    "supertack_plate_temp_initial_layer": [
+        "30"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "95"
+    ],
+    "textured_cool_plate_temp_initial_layer": [
+        "30"
+    ],
+    "overhang_fan_threshold": [
+        "75%"
+    ],
+    "overhang_fan_speed": [
+        "70"
+    ],
+    "slow_down_for_layer_cooling": [
+        "1"
+    ],
+    "close_fan_the_first_x_layers": [
+        "2"
+    ],
+    "filament_flow_ratio": [
+        "1"
+    ],
+    "reduce_fan_stop_start_freq": [
+        "0"
+    ],
+    "fan_cooling_layer_time": [
+        "60"
+    ],
+    "filament_cost": [
+        "40"
+    ],
+    "filament_density": [
+        "0.9"
+    ],
+    "filament_deretraction_speed": [
+        "40"
+    ],
+    "filament_diameter": [
+        "1.75"
+    ],
+    "filament_max_volumetric_speed": [
+        "2.8"
+    ],
+    "filament_minimal_purge_on_wipe_tower": [
+        "15"
+    ],
+    "filament_retraction_minimum_travel": [
+        "nil"
+    ],
+    "filament_retract_before_wipe": [
+        "100%"
+    ],
+    "filament_retract_when_changing_layer": [
+        "nil"
+    ],
+    "filament_retraction_length": [
+        "nil"
+    ],
+    "filament_z_hop": [
+        "0.2"
+    ],
+    "filament_z_hop_types": [
+        "Spiral Lift"
+    ],
+    "filament_retract_restart_extra": [
+        "nil"
+    ],
+    "filament_retraction_speed": [
+        "40"
+    ],
+    "filament_settings_id": [
+        ""
+    ],
+    "filament_soluble": [
+        "0"
+    ],
+    "filament_type": [
+        "TPS"
+    ],
+    "filament_vendor": [
+        "PrintaLot"
+    ],
+    "filament_wipe": [
+        "nil"
+    ],
+    "filament_wipe_distance": [
+        "3"
+    ],
+    "bed_type": [
+        "Cool Plate"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "280"
+    ],
+    "full_fan_speed_layer": [
+        "0"
+    ],
+    "fan_max_speed": [
+        "40"
+    ],
+    "fan_min_speed": [
+        "20"
+    ],
+    "slow_down_min_speed": [
+        "20"
+    ],
+    "slow_down_layer_time": [
+        "15"
+    ],
+    "nozzle_temperature": [
+        "285"
+    ],
+    "temperature_vitrification": [
+        "100"
+    ],
+    "during_print_exhaust_fan_speed": [
+        "100"
+    ],
+    "activate_air_filtration": [
+        "1"
+    ],
+    "activate_chamber_temp_control": [
+        "0"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "complete_print_exhaust_fan_speed": [
+        "0"
+    ],
+    "dont_slow_down_outer_wall": [
+        "0"
+    ],
+    "compatible_printers": [
+        "Qidi Q2 0.4 nozzle",
+        "Qidi Q2 0.6 nozzle",
+        "Qidi Q2 0.8 nozzle"
+    ],
+    "additional_cooling_fan_speed": [
+        "0"
+    ],
+    "nozzle_temperature_range_low": [
+        "265"
+    ],
+    "nozzle_temperature_range_high": [
+        "290"
+    ],
+    "enable_overhang_bridge_fan": [
+        "1"
+    ],
+    "filament_id": "OFLUYr3L",
+    "filament_notes": [
+        "PrintaLot Sensaflex, 1.75 mm TPS with a silicone-like touch, 91 Shore A. Needs a direct drive extruder and an all-metal hotend. Feed it from an external spool, not from an AMS or CFS."
+    ],
+    "setting_id": "fmiSCS8hqyHlFQ7z"
+}
