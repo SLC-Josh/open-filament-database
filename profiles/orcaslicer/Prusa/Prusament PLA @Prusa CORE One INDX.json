@@ -132,6 +132,12 @@
     "temperature_vitrification": [
         "60"
     ],
+    "textured_plate_temp": [
+        "60"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ],
     "idle_temperature": [
         "0"
     ],
@@ -171,12 +177,6 @@
     "compatible_printers_condition": "",
     "enable_overhang_bridge_fan": [
         "1"
-    ],
-    "textured_plate_temp": [
-        "60"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "60"
     ],
     "activate_chamber_temp_control": [
         "1"

@@ -132,6 +132,12 @@
     "temperature_vitrification": [
         "60"
     ],
+    "textured_plate_temp": [
+        "60"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ],
     "idle_temperature": "0",
     "nozzle_temperature_range_low": [
         "190"
@@ -157,11 +163,5 @@
     ],
     "include": [
         "fdm_filament_template_nextruder_pla"
-    ],
-    "filament_unloading_speed": [
-        "100"
-    ],
-    "filament_unloading_speed_start": [
-        "100"
     ]
 }
