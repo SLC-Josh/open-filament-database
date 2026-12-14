@@ -10,7 +10,7 @@
         "105"
     ],
     "hot_plate_temp": [
-        "105"
+        "110"
     ],
     "cool_plate_temp_initial_layer": [
         "105"
@@ -19,7 +19,7 @@
         "105"
     ],
     "hot_plate_temp_initial_layer": [
-        "105"
+        "100"
     ],
     "overhang_fan_threshold": [
         "25%"
@@ -131,6 +131,12 @@
     ],
     "temperature_vitrification": [
         "110"
+    ],
+    "textured_plate_temp": [
+        "110"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "100"
     ],
     "idle_temperature": "0",
     "nozzle_temperature_range_low": [

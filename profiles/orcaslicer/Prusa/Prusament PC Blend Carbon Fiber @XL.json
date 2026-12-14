@@ -142,6 +142,12 @@
     "renamed_from": "Prusament PC-CF XL;Prusament PC-CF @XL 5T;Prusament PC-CF XL 5T;Prusament PC-CF @XL",
     "setting_id": "kEl0d9cAhfqIdihm",
     "filament_id": "OFdO6vpt",
+    "textured_plate_temp_initial_layer": [
+        "100"
+    ],
+    "textured_plate_temp": [
+        "105"
+    ],
     "filament_loading_speed_start": [
         "19"
     ],

@@ -167,6 +167,12 @@
     "temperature_vitrification": [
         "110"
     ],
+    "textured_plate_temp": [
+        "110"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "110"
+    ],
     "idle_temperature": [
         "130"
     ],
@@ -204,9 +210,6 @@
     "supertack_plate_temp": [
         "35"
     ],
-    "textured_plate_temp": [
-        "45"
-    ],
     "filament_multitool_ramming_flow": [
         "10",
         "10",
@@ -222,9 +225,6 @@
         "18",
         "18",
         "18"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "45"
     ],
     "filament_long_retractions_when_cut": [
         "0",

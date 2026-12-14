@@ -19,7 +19,7 @@
         "100"
     ],
     "hot_plate_temp_initial_layer": [
-        "100"
+        "90"
     ],
     "overhang_fan_threshold": [
         "95%"
@@ -142,6 +142,12 @@
     "renamed_from": "Prusament PA-CF XL;Prusament PA-CF @XL 5T;Prusament PA-CF XL 5T;Prusament PA-CF @XL",
     "setting_id": "exG5swknk2cWAbpY",
     "filament_id": "OF4MZtnE",
+    "textured_plate_temp_initial_layer": [
+        "90"
+    ],
+    "textured_plate_temp": [
+        "105"
+    ],
     "filament_loading_speed_start": [
         "19"
     ],

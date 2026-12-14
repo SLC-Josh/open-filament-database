@@ -132,6 +132,12 @@
     "temperature_vitrification": [
         "80"
     ],
+    "textured_plate_temp": [
+        "65"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "65"
+    ],
     "idle_temperature": [
         "170"
     ],
@@ -150,12 +156,6 @@
         "Prusa CORE One L 0.4 nozzle"
     ],
     "setting_id": "yHUGQJhN0HUa7A5V",
-    "textured_plate_temp": [
-        "65"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "65"
-    ],
     "enable_overhang_bridge_fan": [
         "1"
     ],

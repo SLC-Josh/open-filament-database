@@ -148,5 +148,11 @@
     ],
     "filament_spool_weight": [
         "278"
+    ],
+    "textured_plate_temp": [
+        "75"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "75"
     ]
 }

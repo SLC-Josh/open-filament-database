@@ -116,6 +116,12 @@
     "temperature_vitrification": [
         "140"
     ],
+    "textured_plate_temp": [
+        "115"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "110"
+    ],
     "idle_temperature": "0",
     "nozzle_temperature_range_low": [
         "260"

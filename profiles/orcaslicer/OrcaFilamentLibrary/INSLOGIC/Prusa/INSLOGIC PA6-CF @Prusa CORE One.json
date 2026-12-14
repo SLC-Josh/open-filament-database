@@ -132,6 +132,12 @@
     "temperature_vitrification": [
         "108"
     ],
+    "textured_plate_temp": [
+        "60"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ],
     "idle_temperature": [
         "170"
     ],
@@ -153,12 +159,6 @@
         "3"
     ],
     "setting_id": "ZCYSMR6VCj0IrYAF",
-    "textured_plate_temp": [
-        "60"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "60"
-    ],
     "enable_overhang_bridge_fan": [
         "1"
     ],

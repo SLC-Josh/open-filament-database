@@ -140,6 +140,8 @@
     "renamed_from": "Prusament PVB XL;Prusament PVB @XL 5T;Prusament PVB XL 5T",
     "setting_id": "RF55nfxQwqUqe00Q",
     "filament_id": "OFh7mvPO",
+    "textured_plate_temp_initial_layer": "75",
+    "textured_plate_temp": "75",
     "filament_loading_speed_start": "50",
     "filament_loading_speed": "10",
     "filament_unloading_speed_start": "100",

@@ -130,6 +130,12 @@
     "temperature_vitrification": [
         "100"
     ],
+    "textured_plate_temp_initial_layer": [
+        "50"
+    ],
+    "textured_plate_temp": [
+        "50"
+    ],
     "idle_temperature": "70",
     "additional_cooling_fan_speed": [
         "70"
