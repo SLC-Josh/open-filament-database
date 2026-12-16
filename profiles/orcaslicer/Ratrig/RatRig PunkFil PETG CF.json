@@ -100,7 +100,7 @@
         "0"
     ],
     "filament_type": [
-        "PETG-CF10"
+        "PETG-CF"
     ],
     "filament_vendor": [
         "RatRig"
@@ -157,7 +157,7 @@
         "1"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "supertack_plate_temp": [
         "70"
@@ -235,7 +235,7 @@
         "220"
     ],
     "setting_id": "o2dP6EwooarikQ8R",
-    "filament_id": "OFe61n6v",
+    "filament_id": "OFa9sTUs",
     "enable_pressure_advance": [
         "1"
     ],

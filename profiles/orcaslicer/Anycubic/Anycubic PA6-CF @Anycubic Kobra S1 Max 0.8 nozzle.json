@@ -321,7 +321,7 @@
         "0.025"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "slow_down_layer_time_BRASS": [
         "2"

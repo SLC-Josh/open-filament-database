@@ -353,7 +353,7 @@
         "1"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "retraction_distances_when_ec": [
         "0"

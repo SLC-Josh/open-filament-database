@@ -157,6 +157,9 @@
     "filament_extruder_variant": [
         "Direct Drive Standard"
     ],
+    "required_nozzle_HRC": [
+        "3"
+    ],
     "setting_id": "O3tz36NNMoagELL0",
     "filament_multitool_ramming_flow": [
         "13",

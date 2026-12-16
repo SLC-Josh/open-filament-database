@@ -156,7 +156,7 @@
         "Prusa CORE One L 0.4 nozzle"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "setting_id": "ZCYSMR6VCj0IrYAF",
     "enable_overhang_bridge_fan": [

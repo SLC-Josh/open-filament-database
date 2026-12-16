@@ -100,7 +100,7 @@
         "0"
     ],
     "filament_type": [
-        "ASA"
+        "ASA-CF"
     ],
     "filament_vendor": [
         "DREMC"
@@ -157,7 +157,7 @@
         "1"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "supertack_plate_temp": [
         "0"
@@ -194,11 +194,11 @@
         "12"
     ],
     "nozzle_temperature_range_high": [
-        "280"
+        "290"
     ],
     "nozzle_temperature_range_low": [
         "240"
     ],
-    "filament_id": "OFdI4zMo",
+    "filament_id": "OFVSJ0fZ",
     "setting_id": "ZcipEKAqtBcAm6vR"
 }

@@ -100,7 +100,7 @@
         "0"
     ],
     "filament_type": [
-        "PA"
+        "PA-CF"
     ],
     "filament_vendor": [
         "Cubicon"
@@ -159,7 +159,7 @@
     "required_nozzle_HRC": [
         "40"
     ],
-    "filament_id": "OFiEz2XI",
+    "filament_id": "OFsbmcBO",
     "default_filament_colour": "",
     "additional_cooling_fan_speed": [
         "0"

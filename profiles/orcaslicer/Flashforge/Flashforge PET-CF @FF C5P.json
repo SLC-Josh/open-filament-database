@@ -157,6 +157,9 @@
     "filament_extruder_variant": [
         "Direct Drive Standard"
     ],
+    "required_nozzle_HRC": [
+        "40"
+    ],
     "setting_id": "W6i9E22BVo11TeCm",
     "filament_multitool_ramming_flow": [
         "13",

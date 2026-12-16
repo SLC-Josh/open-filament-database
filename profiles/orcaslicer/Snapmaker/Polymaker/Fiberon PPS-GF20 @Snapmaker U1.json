@@ -22,7 +22,7 @@
         ""
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "bed_type": [
         "Cool Plate"
@@ -184,7 +184,7 @@
         "100"
     ],
     "filament_type": [
-        "ABS"
+        "PPS"
     ],
     "nozzle_temperature_range_low": [
         "300"
@@ -198,7 +198,7 @@
     "filament_notes": [
         "eSUN ABS+\nSunlu ABS+\n"
     ],
-    "filament_id": "OFeVzkSU",
+    "filament_id": "OFxFw5LT",
     "additional_cooling_fan_speed": [
         "0",
         "0"

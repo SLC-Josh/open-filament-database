@@ -88,7 +88,7 @@
         "0"
     ],
     "filament_type": [
-        "PLA"
+        "PLA-CF"
     ],
     "filament_vendor": [
         "Elegoo"
@@ -171,7 +171,7 @@
     "additional_cooling_fan_speed": [
         "0"
     ],
-    "filament_id": "OFln72PT",
+    "filament_id": "OFoXUxWn",
     "setting_id": "rvrpVcpcUAtwXgsn",
     "pressure_advance": [
         "0.024"

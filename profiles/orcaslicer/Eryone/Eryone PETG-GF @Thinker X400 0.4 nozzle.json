@@ -160,7 +160,7 @@
         "0"
     ],
     "filament_type": [
-        "PETG"
+        "PETG-GF"
     ],
     "filament_unloading_speed": [
         "90"
@@ -241,5 +241,5 @@
         "60"
     ],
     "setting_id": "S1FBfw93PzYJMhCa",
-    "filament_id": "OFbzOkXX"
+    "filament_id": "OF0VM65c"
 }

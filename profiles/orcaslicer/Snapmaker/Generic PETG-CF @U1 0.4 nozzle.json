@@ -22,7 +22,7 @@
         ""
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "bed_type": [
         "Hot Plate"

@@ -100,7 +100,7 @@
         "0"
     ],
     "filament_type": [
-        "PP"
+        "PP-CF"
     ],
     "filament_vendor": [
         "FILL3D"
@@ -157,7 +157,7 @@
         "1"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "supertack_plate_temp": [
         "0"
@@ -202,7 +202,7 @@
     "nozzle_temperature_range_low": [
         "220"
     ],
-    "filament_id": "OFg8hMzT",
+    "filament_id": "OFXp8uPh",
     "enable_pressure_advance": [
         "1"
     ],

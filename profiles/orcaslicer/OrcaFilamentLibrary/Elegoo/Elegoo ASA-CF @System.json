@@ -88,7 +88,7 @@
         "0"
     ],
     "filament_type": [
-        "ASA"
+        "ASA-CF"
     ],
     "filament_vendor": [
         "Elegoo"
@@ -130,7 +130,7 @@
         "1"
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "slow_down_for_layer_cooling": [
         "1"
@@ -163,7 +163,7 @@
     "nozzle_temperature_range_low": [
         "240"
     ],
-    "filament_id": "OFryjl35",
+    "filament_id": "OFRHfz3D",
     "renamed_from": "Elegoo ASA-CF",
     "setting_id": "XT1aUl4pe9t0Ijwg",
     "pressure_advance": [

@@ -22,7 +22,7 @@
         ""
     ],
     "required_nozzle_HRC": [
-        "3"
+        "40"
     ],
     "bed_type": [
         "Cool Plate"
@@ -185,7 +185,7 @@
         "100"
     ],
     "filament_type": [
-        "ASA"
+        "ASA-CF"
     ],
     "default_filament_colour": [
         ""
@@ -196,7 +196,7 @@
     "nozzle_temperature_range_high": [
         "280"
     ],
-    "filament_id": "OF0omtEb",
+    "filament_id": "OFCQcBWo",
     "additional_cooling_fan_speed": [
         "0",
         "0"
