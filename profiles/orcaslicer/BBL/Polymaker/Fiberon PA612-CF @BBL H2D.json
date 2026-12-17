@@ -52,19 +52,19 @@
         "70"
     ],
     "eng_plate_temp": [
-        "100"
+        "50"
     ],
     "eng_plate_temp_initial_layer": [
-        "100"
+        "50"
     ],
     "fan_cooling_layer_time": [
         "5"
     ],
     "fan_max_speed": [
-        "30"
+        "0"
     ],
     "fan_min_speed": [
-        "10"
+        "0"
     ],
     "filament_adaptive_volumetric_speed": [
         "0"
@@ -299,10 +299,10 @@
         "1"
     ],
     "hot_plate_temp": [
-        "100"
+        "50"
     ],
     "hot_plate_temp_initial_layer": [
-        "100"
+        "50"
     ],
     "filament_ingredients_safe": "1",
     "filament_emission_safe": "1",
@@ -349,7 +349,7 @@
         "260"
     ],
     "overhang_fan_speed": [
-        "40"
+        "0"
     ],
     "overhang_fan_threshold": [
         "0%"
@@ -393,10 +393,10 @@
         "180"
     ],
     "textured_plate_temp": [
-        "100"
+        "50"
     ],
     "textured_plate_temp_initial_layer": [
-        "100"
+        "50"
     ],
     "volumetric_speed_coefficients": [
         "0 0 0 0 0 0"

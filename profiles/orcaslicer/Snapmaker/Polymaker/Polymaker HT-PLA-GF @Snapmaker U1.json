@@ -28,10 +28,10 @@
         "Cool Plate"
     ],
     "hot_plate_temp": [
-        "65"
+        "55"
     ],
     "hot_plate_temp_initial_layer": [
-        "65"
+        "55"
     ],
     "overhang_fan_threshold": [
         "50%"

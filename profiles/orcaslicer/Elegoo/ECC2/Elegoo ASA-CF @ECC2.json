@@ -43,7 +43,7 @@
         "20"
     ],
     "filament_density": [
-        "1.1"
+        "1.13"
     ],
     "filament_deretraction_speed": [
         "nil"
@@ -166,7 +166,7 @@
         "280"
     ],
     "nozzle_temperature_range_low": [
-        "240"
+        "250"
     ],
     "filament_id": "OFRHfz3D",
     "setting_id": "X7ugJOOrWixpeke8",
