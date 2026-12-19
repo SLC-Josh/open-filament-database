@@ -156,10 +156,10 @@
         "1"
     ],
     "during_print_exhaust_fan_speed": [
-        "255"
+        "100"
     ],
     "complete_print_exhaust_fan_speed": [
-        "255"
+        "100"
     ],
     "renamed_from": "Cubicon PLAi21 @base",
     "setting_id": "vcLVF3cglagBfVAF",
