@@ -52,6 +52,5 @@
     "filament_shrinkage_compensation_xy": "0.22%",
     "filament_shrinkage_compensation_z": "0.22%",
     "enable_dynamic_fan_speeds": "1",
-    "overhang_fan_speed_0": "25",
-    "compatible_prints_condition": "notes!~/.*HT_HOTEND_HT.*/"
+    "overhang_fan_speed_0": "25"
 }

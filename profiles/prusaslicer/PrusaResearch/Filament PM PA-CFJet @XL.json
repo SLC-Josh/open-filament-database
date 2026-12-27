@@ -1,7 +1,7 @@
 {
     "cooling": "0",
     "compatible_printers": "",
-    "compatible_printers_condition": "nozzle_diameter[0]>=0.4 and nozzle_diameter[0]!=0.6 and nozzle_diameter[0]!=0.8 and printer_model=~/(XL|XL2|XL5|XLIS|XL2IS|XL5IS)/",
+    "compatible_printers_condition": "nozzle_diameter[0]>=0.4 and nozzle_diameter[0]!=0.6 and nozzle_diameter[0]!=0.8 and printer_notes=~/.*XL.*/",
     "end_filament_gcode": "\"; Filament-specific end gcode\"",
     "extrusion_multiplier": "1.02",
     "filament_loading_speed": "10",

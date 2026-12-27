@@ -1,7 +1,7 @@
 {
     "cooling": "1",
     "compatible_printers": "",
-    "compatible_printers_condition": "nozzle_diameter[0]==0.6 and printer_model=~/(COREONE|COREONEOAK|COREONEL)/ and ! single_extruder_multi_material and printer_notes!~/.*HT400.*/",
+    "compatible_printers_condition": "printer_model=~/(COREONE|COREONEOAK|COREONEL)/ and nozzle_diameter[0]==0.6 and ! single_extruder_multi_material",
     "end_filament_gcode": "\"; Filament-specific end gcode\"",
     "extrusion_multiplier": "1.05",
     "filament_loading_speed": "10",
@@ -53,6 +53,5 @@
     "chamber_temperature": "55",
     "chamber_minimal_temperature": "40",
     "filament_shrinkage_compensation_xy": "0%",
-    "filament_shrinkage_compensation_z": "0.28%",
-    "compatible_prints_condition": "notes!~/.*HT_HOTEND_HT.*/"
+    "filament_shrinkage_compensation_z": "0.28%"
 }
