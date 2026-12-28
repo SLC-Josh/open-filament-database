@@ -56,5 +56,6 @@
     "filament_stamping_distance": "45",
     "filament_stamping_loading_speed": "26.5",
     "enable_dynamic_fan_speeds": "1",
-    "overhang_fan_speed_0": "40"
+    "overhang_fan_speed_0": "40",
+    "compatible_prints_condition": "notes!~/.*HT_HOTEND_HT.*/"
 }

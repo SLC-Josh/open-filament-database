@@ -3,7 +3,7 @@
     "compatible_printers": "",
     "compatible_printers_condition": "printer_model=~/(COREONE|COREONEOAK|COREONEL)/ and nozzle_diameter[0]==0.5 and nozzle_high_flow[0] and ! single_extruder_multi_material",
     "end_filament_gcode": "\"; Filament-specific end gcode\"",
-    "extrusion_multiplier": "1",
+    "extrusion_multiplier": "0.96",
     "filament_loading_speed": "10",
     "filament_loading_speed_start": "50",
     "filament_unloading_speed": "60",

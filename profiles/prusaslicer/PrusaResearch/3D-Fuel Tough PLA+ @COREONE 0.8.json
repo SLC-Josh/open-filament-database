@@ -57,5 +57,6 @@
     "overhang_fan_speed_2": "85",
     "overhang_fan_speed_3": "0",
     "chamber_temperature": "20",
-    "chamber_minimal_temperature": "0"
+    "chamber_minimal_temperature": "0",
+    "compatible_prints_condition": "notes!~/.*HT_HOTEND_HT.*/"
 }
