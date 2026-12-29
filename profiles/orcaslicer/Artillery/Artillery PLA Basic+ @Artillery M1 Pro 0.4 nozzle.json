@@ -153,6 +153,12 @@
     "during_print_exhaust_fan_speed": [
         "100"
     ],
+    "textured_plate_temp": [
+        "55"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "55"
+    ],
     "enable_pressure_advance": [
         "1"
     ],

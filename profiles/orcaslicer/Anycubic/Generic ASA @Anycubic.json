@@ -144,6 +144,12 @@
     "renamed_from": "Anycubic Generic ASA",
     "setting_id": "o2Cr8cBtE4OKsTqm",
     "filament_id": "OFLPAxz3",
+    "textured_plate_temp": [
+        "100"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "100"
+    ],
     "compatible_printers": [
         "Anycubic i3 Mega S 0.4 nozzle",
         "Anycubic Chiron 0.4 nozzle",

@@ -150,6 +150,12 @@
     "renamed_from": "Anycubic Generic PETG",
     "setting_id": "ddafY4oOvEc6L6Ej",
     "filament_id": "OFYPdQJh",
+    "textured_plate_temp": [
+        "75"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "75"
+    ],
     "compatible_printers": [
         "Anycubic i3 Mega S 0.4 nozzle",
         "Anycubic Chiron 0.4 nozzle",

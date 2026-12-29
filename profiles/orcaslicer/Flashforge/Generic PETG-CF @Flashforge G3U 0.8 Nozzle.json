@@ -13,7 +13,7 @@
         "70"
     ],
     "textured_plate_temp": [
-        "85"
+        "75"
     ],
     "cool_plate_temp_initial_layer": [
         "85"
@@ -25,7 +25,7 @@
         "75"
     ],
     "textured_plate_temp_initial_layer": [
-        "85"
+        "75"
     ],
     "overhang_fan_threshold": [
         "25%"

@@ -150,6 +150,12 @@
     "renamed_from": "Anycubic Generic PETG",
     "setting_id": "qe2wYLf7CEMjmfxj",
     "filament_id": "OFo6n2pB",
+    "textured_plate_temp": [
+        "45"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "45"
+    ],
     "compatible_printers": [
         "Anycubic Kobra 3 0.4 nozzle"
     ],
@@ -251,11 +257,5 @@
     ],
     "support_material_interface_fan_speed": [
         "-1"
-    ],
-    "textured_plate_temp": [
-        "45"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "45"
     ]
 }

@@ -144,6 +144,12 @@
     "renamed_from": "Anycubic Generic ASA",
     "setting_id": "U66DGcpZeZ24VfPe",
     "filament_id": "OF0yFLkY",
+    "textured_plate_temp": [
+        "45"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "45"
+    ],
     "compatible_printers": [
         "Anycubic Kobra 3 0.4 nozzle"
     ],
@@ -245,11 +251,5 @@
     ],
     "support_material_interface_fan_speed": [
         "-1"
-    ],
-    "textured_plate_temp": [
-        "45"
-    ],
-    "textured_plate_temp_initial_layer": [
-        "45"
     ]
 }
