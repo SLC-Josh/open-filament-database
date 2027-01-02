@@ -426,6 +426,9 @@
     "first_x_layer_fan_speed": [
         "0"
     ],
+    "fins_extrude_safe_temp": [
+        "71"
+    ],
     "setting_id": "GFSG00_00",
     "include": [
         "fdm_filament_template_direct_dual"

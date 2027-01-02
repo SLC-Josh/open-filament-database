@@ -412,6 +412,9 @@
         "300"
     ],
     "filament_id": "OFTRZ8Y4",
+    "fins_extrude_safe_temp": [
+        "74"
+    ],
     "setting_id": "GFSG50_14",
     "include": [
         "fdm_filament_template_direct_dual"

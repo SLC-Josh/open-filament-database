@@ -406,5 +406,8 @@
         "100"
     ],
     "filament_id": "OFFbSnCD",
+    "fins_extrude_safe_temp": [
+        "57"
+    ],
     "setting_id": "GFSA17_07"
 }

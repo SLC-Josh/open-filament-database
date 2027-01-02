@@ -406,5 +406,8 @@
         "500"
     ],
     "filament_id": "OFKhMPeX",
+    "fins_extrude_safe_temp": [
+        "117"
+    ],
     "setting_id": "GFSC00_14"
 }

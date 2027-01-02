@@ -413,6 +413,9 @@
         "200"
     ],
     "filament_id": "OF0wBGNx",
+    "fins_extrude_safe_temp": [
+        "110"
+    ],
     "setting_id": "GFSB51_11",
     "include": [
         "fdm_filament_template_direct_dual"

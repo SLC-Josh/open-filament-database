@@ -405,6 +405,9 @@
         "100"
     ],
     "filament_id": "OF342jVN",
+    "fins_extrude_safe_temp": [
+        "57"
+    ],
     "setting_id": "GFSA10_19",
     "pre_start_fan_time": [
         "2"

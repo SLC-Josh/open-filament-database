@@ -433,6 +433,9 @@
         "300"
     ],
     "filament_id": "OFovEIbw",
+    "fins_extrude_safe_temp": [
+        "69"
+    ],
     "setting_id": "GFSG02_10",
     "include": [
         "fdm_filament_template_direct_dual_e3d"

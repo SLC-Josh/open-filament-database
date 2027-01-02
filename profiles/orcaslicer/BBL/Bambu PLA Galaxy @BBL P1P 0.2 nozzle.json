@@ -416,6 +416,9 @@
         "100"
     ],
     "filament_id": "OFQ3e56w",
+    "fins_extrude_safe_temp": [
+        "57"
+    ],
     "setting_id": "GFSA15_04",
     "include": [
         "fdm_filament_template_direct_dual"

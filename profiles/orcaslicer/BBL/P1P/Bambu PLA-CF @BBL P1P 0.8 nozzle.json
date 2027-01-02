@@ -420,6 +420,9 @@
         "100"
     ],
     "filament_id": "OFEswT5W",
+    "fins_extrude_safe_temp": [
+        "57"
+    ],
     "setting_id": "GFSA50_11",
     "include": [
         "fdm_filament_template_direct_dual"

@@ -418,6 +418,9 @@
     ],
     "filament_id": "OFwPrlCM",
     "description": "To get better transparent or translucent results with the corresponding filament, please refer to this wiki: Printing tips for transparent PETG.",
+    "fins_extrude_safe_temp": [
+        "74"
+    ],
     "setting_id": "GFSG01_06",
     "include": [
         "fdm_filament_template_direct_dual_e3d"

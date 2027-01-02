@@ -435,6 +435,9 @@
         "500"
     ],
     "filament_id": "OFg57Nmc",
+    "fins_extrude_safe_temp": [
+        "113"
+    ],
     "setting_id": "GFSC01_33",
     "first_x_layer_fan_speed": [
         "0"

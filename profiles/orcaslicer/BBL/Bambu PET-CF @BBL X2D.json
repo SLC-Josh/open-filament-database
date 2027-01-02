@@ -474,6 +474,9 @@
     "pre_start_fan_time": [
         "2"
     ],
+    "fins_extrude_safe_temp": [
+        "205"
+    ],
     "setting_id": "GFST01_07",
     "include": [
         "fdm_filament_template_direct_bowden_e3d"

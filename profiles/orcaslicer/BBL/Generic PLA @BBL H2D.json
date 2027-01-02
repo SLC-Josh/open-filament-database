@@ -422,6 +422,9 @@
     ],
     "filament_id": "OFDSrzZ8",
     "description": "The generic presets are conservatively tuned for compatibility with a wider range of filaments. For higher printing quality and speeds, please use Bambu filaments with Bambu presets.",
+    "fins_extrude_safe_temp": [
+        "57"
+    ],
     "setting_id": "GFSL99_06",
     "include": [
         "fdm_filament_template_direct_dual_e3d"

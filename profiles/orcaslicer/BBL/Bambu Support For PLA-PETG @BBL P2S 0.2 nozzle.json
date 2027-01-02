@@ -417,6 +417,9 @@
     ],
     "filament_id": "OFIfnzxC",
     "description": "This is a non-water-soluble support filament, and usually it is only for the support structure and not for the model body. To get better printing quality, please refer to this wiki: Printing Tips for Support Filament and Support Function.",
+    "fins_extrude_safe_temp": [
+        "57"
+    ],
     "setting_id": "GFSS05_11",
     "first_x_layer_fan_speed": [
         "40"

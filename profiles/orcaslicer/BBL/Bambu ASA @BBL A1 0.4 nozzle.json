@@ -405,5 +405,8 @@
     ],
     "filament_id": "OFfBpSRI",
     "description": "When printing this filament, there's a risk of warping and low layer adhesion strength. To get better results, please refer to this wiki: Printing Tips for High Temp / Engineering materials.",
+    "fins_extrude_safe_temp": [
+        "100"
+    ],
     "setting_id": "GFSB01_09"
 }

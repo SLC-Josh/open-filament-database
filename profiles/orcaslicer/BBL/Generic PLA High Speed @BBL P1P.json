@@ -416,6 +416,9 @@
         "100"
     ],
     "filament_id": "OFmpMwxS",
+    "fins_extrude_safe_temp": [
+        "57"
+    ],
     "setting_id": "GFSL95_02",
     "include": [
         "fdm_filament_template_direct_dual"

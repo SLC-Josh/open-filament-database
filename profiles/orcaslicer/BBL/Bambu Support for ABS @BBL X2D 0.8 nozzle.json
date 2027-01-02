@@ -435,6 +435,9 @@
     ],
     "filament_id": "OFf6mfQO",
     "description": "This is a non-water-soluble support filament, and usually it is only for the support structure and not for the model body. To get better printing quality, please refer to this wiki: Printing Tips for Support Filament and Support Function.",
+    "fins_extrude_safe_temp": [
+        "100"
+    ],
     "setting_id": "GFSS06_23",
     "include": [
         "fdm_filament_template_direct_bowden"

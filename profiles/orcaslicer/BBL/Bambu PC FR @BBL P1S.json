@@ -413,6 +413,9 @@
         "500"
     ],
     "filament_id": "OFg57Nmc",
+    "fins_extrude_safe_temp": [
+        "113"
+    ],
     "setting_id": "GFSC01_04",
     "include": [
         "fdm_filament_template_direct_dual"
